@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký Tham Gia Halloween 🎃</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="register-page">
+    <header>
+      <h1>🕸️ Đăng ký Tham Gia Đêm Hội Halloween 🎃</h1>
+      <p>Đêm ma quái đang đến gần — hãy ghi danh trước khi quá muộn! 💀</p>
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="lienhe.html">📨 Liên hệ</a>
+        <a href="dangki.html" class="active">🧛 Đăng ký</a>
+      </nav>
+    </header>
+
+    <section class="register-form">
+      <h2>📋 Mẫu Đăng Ký Tham Gia</h2>
+      <form action="#" method="post">
+        <label for="fullname">🧙‍♀️ Họ và tên:</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="Nhập họ và tên của bạn..."
+          required
+        />
+
+        <label for="email">📧 Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@gmail.com"
+          required
+        />
+
+        <label for="phone">📱 Số điện thoại:</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="Nhập số điện thoại..."
+          required
+        />
+
+        <label for="costume">🎭 Bạn sẽ hóa trang thành gì?</label>
+        <input
+          type="text"
+          id="costume"
+          name="costume"
+          placeholder="VD: Ma cà rồng, Phù thủy, Zombie..."
+        />
+
+        <label for="group">🕷️ Số người đi cùng:</label>
+        <select id="group" name="group">
+          <option value="1">Một mình 😈</option>
+          <option value="2">2 người</option>
+          <option value="3">3 người</option>
+          <option value="4">4 người</option>
+          <option value="5+">Nhóm trên 5 người</option>
+        </select>
+
+        <label for="note">💀 Ghi chú thêm:</label>
+        <textarea
+          id="note"
+          name="note"
+          rows="4"
+          placeholder="Bạn muốn gửi lời nhắn hay yêu cầu gì thêm không?"
+        ></textarea>
+
+        <button type="submit">🎃 Gửi Đăng Ký Ngay</button>
+      </form>
+    </section>
+  </body>
+</html>

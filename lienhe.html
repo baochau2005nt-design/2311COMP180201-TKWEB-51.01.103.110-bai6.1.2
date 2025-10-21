@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liên hệ Halloween</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="contact-page">
+    <header>
+      <h1>🎃 Liên hệ Đêm Hội Halloween</h1>
+      <p>Hãy gửi lời nhắn bí ẩn của bạn cho chúng tôi... nếu bạn dám! 👻</p>
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="contact.html" class="active">📨 Liên hệ</a>
+        <a href="dangki.html">🧛 Đăng ký</a>
+      </nav>
+    </header>
+
+    <section class="contact-form">
+      <h2>📬 Gửi tin nhắn cho chúng tôi</h2>
+      <form action="#" method="post">
+        <label for="name">🧛 Họ và tên:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Nhập tên của bạn..."
+          required
+        />
+
+        <label for="email">📧 Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@gmail.com"
+          required
+        />
+
+        <label for="subject">🎭 Chủ đề:</label>
+        <input
+          type="text"
+          id="subject"
+          name="subject"
+          placeholder="VD: Đăng ký tham gia, đặt hàng, góp ý..."
+        />
+
+        <label for="message">💀 Tin nhắn:</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Viết nội dung tại đây..."
+          required
+        ></textarea>
+
+        <button type="submit">Gửi đi 👻</button>
+      </form>
+    </section>
+  </body>
+</html>

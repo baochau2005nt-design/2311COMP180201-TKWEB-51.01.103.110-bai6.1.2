@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thiệp mời Halloween</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <audio id="bg-music" src="audio/halloween.mp3" loop></audio>
+
+    <img src="images/ma.png" class="ghost ghost1" alt="ghost" />
+    <img src="images/ma.png" class="ghost ghost2" alt="ghost" />
+    <img src="images/halloween-23439_640.webp" class="pumpkin" alt="pumpkin" />
+
+    <div class="lightning">
+      <img src="images/chớp.png" />
+    </div>
+
+    <header>
+      <h1>🎃 Bạn được mời đến HALLOWEEN PARTY 🎃</h1>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>👻 Chào mừng đến với Lễ hội Halloween!</h2>
+        <p>
+          Cùng hòa mình vào không khí rùng rợn và vui nhộn của đêm hội ma quái.
+          Hãy hóa trang, vui chơi và thưởng thức những món ăn kỳ bí!
+        </p>
+        <h2>Lịch sử của Halloween</h2>
+        <p>
+          All Hallows’ Evening (viết tắt là Halloween) thường được biết đến với
+          cái tên là “Lễ hội ma quỷ”. Thực tế, Halloween là một lễ hội truyền
+          thống và đặc biệt ở phương Tây, nó thường được diễn ra hàng năm vào
+          ngày 31/10, trước buổi lễ Các Thánh trong Kito Giáo. Halloween là thời
+          điểm đánh dấu một mùa vụ thu hoạch đã kết thúc và đón chờ một mùa đông
+          băng giá. Đồng thời, đây cũng là dịp để chúng ta cùng nhau tưởng nhớ
+          về những vị Thánh, các vị Tử Đạo hay những người thân đã qua đời. Cho
+          đến ngày nay, Halloween đã trở thành lễ hội phổ biến trên toàn thế
+          giới, với quy mô lớn/nhỏ tùy vào mỗi quốc gia.
+        </p>
+        <button id="play-btn">Bật/Tắt nhạc</button>
+      </section>
+
+      <section class="details">
+        <div class="card">
+          <h3>💁🏻‍♀️ Thành viên nhóm</h3>
+          <p>Bảo Châu</p>
+          <p>Ngọc Trinh</p>
+          <p>Hữu Phước</p>
+          <p>Minh Thông</p>
+          <p>Ngọc Diễm</p>
+        </div>
+        <div class="card">
+          <h3>📅 Thời gian</h3>
+          <p>20:00 - 31/10/2025</p>
+        </div>
+        <div class="card">
+          <h3>📍 Địa điểm</h3>
+          <p>
+            Trường đại học Sư phạm Thành phố Hồ Chí Minh, 280 An Dương Vương,
+            Phường Chợ Quán, Thành phố Hồ Chí Minh
+          </p>
+        </div>
+        <div class="card">
+          <h3>🧛 Trang phục</h3>
+          <p>
+            Ma cà rồng, phù thủy, xác ướp, hoặc bất kỳ hóa trang kinh dị nào!
+          </p>
+        </div>
+      </section>
+
+      <section class="shop">
+        <h2>🛍️ Gian hàng Halloween</h2>
+        <p>
+          Khám phá những món đồ hóa trang và phụ kiện giúp bạn nổi bật trong đêm
+          hội ma quái!
+        </p>
+
+        <ul class="product-list">
+          <li>
+            <img src="images/bi_ngo_phat_sang.png" alt="Pumpkin" />
+            <div class="info">
+              <h3>Bí ngô phát sáng</h3>
+              <p>
+                Trang trí tuyệt đẹp cho bữa tiệc Halloween. Có đèn LED đổi màu
+                bên trong, tạo hiệu ứng lung linh ma quái.
+              </p>
+              <span class="price">💰 49.000đ</span>
+              <button>Mua ngay 👻</button>
+            </div>
+          </li>
+
+          <li>
+            <img src="images/non_phu_thuy.png" alt="Witch Hat" />
+            <div class="info">
+              <h3>Nón phù thủy</h3>
+              <p>
+                Nón đen cổ điển, chất vải mềm nhẹ, giúp bạn hóa thân thành phù
+                thủy xinh đẹp hoặc đáng sợ!
+              </p>
+              <span class="price">💰 89.000đ</span>
+              <button>Mua ngay 👻</button>
+            </div>
+          </li>
+
+          <li>
+            <img src="images/nen_ma_am.jpg" alt="Candle" />
+            <div class="info">
+              <h3>Nến ma ám</h3>
+              <p>
+                Ánh sáng đỏ lấp lánh, hình thù đáng sợ cùng với mùi hương nhẹ
+                nhàng.
+              </p>
+              <span class="price">💰 59.000đ</span>
+              <button>Mua ngay 👻</button>
+            </div>
+          </li>
+
+          <li>
+            <img src="images/mat_na_ma_quai.jpg" alt="Mask" />
+            <div class="info">
+              <h3>Mặt nạ ma quái</h3>
+              <p>
+                Mặt nạ phát sáng với họa tiết kinh dị. Dây đeo co giãn thoải
+                mái, phù hợp cho mọi kích cỡ khuôn mặt.
+              </p>
+              <span class="price">💰 79.000đ</span>
+              <button>Mua ngay 👻</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="gallery">
+        <h2>Bộ sưu tập Halloween</h2>
+        <div class="img-list">
+          <img src="images/bsthallo1.jpg" alt="pumpkin" />
+          <img src="images/bsthallo2.jpg" alt="ghost" />
+          <img src="images/bsthallo3.jpg" alt="bat" />
+          <img src="images/bsthallo4.jpg" alt="cat" />
+        </div>
+      </section>
+    </main>
+    <script>
+      $("#play-btn").click(function () {
+        const music = $("#bg-music")[0];
+        if (music.paused) music.play();
+        else music.pause();
+      });
+
+      $(".img-list img").hover(
+        function () {
+          $(this).css("transform", "scale(1.2)");
+        },
+        function () {
+          $(this).css("transform", "scale(1)");
+        }
+      );
+
+      function movePumpkin() {
+        $(".pumpkin")
+          .css({ left: "-150px" })
+          .animate({ left: "110%" }, 15000, "linear", movePumpkin);
+      }
+      movePumpkin();
+
+      function lightningEffect() {
+        $(".lightning").fadeIn(100).fadeOut(300);
+        const delay = Math.random() * 8000 + 3000;
+        setTimeout(lightningEffect, delay);
+      }
+      lightningEffect();
+    </script>
+    <a href="lienhe.html" class="floating-contact">💌 Liên hệ</a>
+    <a href="dangki.html" class="floating-register">🧛 Đăng ký</a>
+  </body>
+</html>
